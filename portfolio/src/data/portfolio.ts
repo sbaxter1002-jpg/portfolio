@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE: ExperienceEntry[] = [
     {
-        id: "word-shadowing",
+        id: "work-shadowing",
         role: "Work Shadowing, Software Development",
         company: "KIGTEK",
         period: "Sep. 2025 (1 day)",
