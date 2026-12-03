@@ -24,7 +24,7 @@ const SKILLS = [
 const TRANSFERABLE = [
     {
         skill: "Teamwork",
-        example: "I work well with people from different backgrounds, and I alswats pick up whatever needs doing rather than waiting to be asked.",
+        example: "I work well with people from different backgrounds, and I always pick up whatever needs doing rather than waiting to be asked.",
     },
     {
         skill: "Communication",
@@ -44,7 +44,7 @@ const LEARNING = ["Game Development", "React"];
 
 const INTERESTS = ["Playing Guitar", "Chess", "Traveling"];
 
-function Chips({ items }) {
+function Chips({ items }: { items: string[] }) {
     return (
         <ul className={styles.chips}>
             {items.map((item) => (
